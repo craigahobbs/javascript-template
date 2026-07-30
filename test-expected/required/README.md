@@ -8,7 +8,7 @@ Coming soon!
 
 ## Links
 
-- [my-package Application](https://johndoe.github.io/my-package/)
+- [API Documentation](https://johndoe.github.io/my-package/)
 - [Source code](https://github.com/johndoe/my-package)
 
 

@@ -4,7 +4,6 @@
 [template-specialize](https://pypi.org/project/template-specialize/).
 
 - Creates a new JavaScript package project
-  - Optional lightweight, client-rendered web application
 - Development experience using [javascript-build](https://github.com/craigahobbs/javascript-build#readme)
 - Run unit tests with [node --test](https://nodejs.org/api/test.html)
 - Code coverage using [c8](https://www.npmjs.com/package/c8)
@@ -12,7 +11,7 @@
 - Static code analysis using [eslint](https://www.npmjs.com/package/eslint)
 - Package documentation using [jsdoc](https://www.npmjs.com/package/jsdoc)
 - Publish the package to [npm](https://www.npmjs.com/)
-- Publish application or documentation to [GitHub Pages](https://pages.github.com/)
+- Publish documentation to [GitHub Pages](https://pages.github.com/)
 
 
 ## Create a New JavaScript Project
@@ -37,8 +36,6 @@ The template defines the following template variables:
 - **email** - the package author's email address
 
 - **github** - the package author's GitHub account name (e.g., "johndoe")
-
-- **noapp** (optional) - if true, the web application is omitted
 
 
 ## Development Basics
@@ -76,7 +73,7 @@ To run unit tests with code coverage, use the **make cover** command:
 make cover
 ~~~
 
-To publish the application or API documentation to [GitHub Pages](https://pages.github.com/), use the **make gh-pages** command:
+To publish the API documentation to [GitHub Pages](https://pages.github.com/), use the **make gh-pages** command:
 
 ~~~
 make gh-pages
@@ -98,22 +95,6 @@ make publish
 ## Project Structure
 
 The project structure is as follows:
-
-~~~
-|-- LICENSE
-|-- Makefile
-|-- README.md
-|-- package.json
-|-- lib
-|   `-- app.js
-|-- test
-|   `-- testApp.js
-`-- static
-    |-- app.css
-    `-- index.html
-~~~
-
-For "noapp" projects the structure is:
 
 ~~~
 |-- LICENSE
