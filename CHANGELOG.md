@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-07-30
+
+- [41a9d55](https://github.com/craigahobbs/javascript-template/commit/41a9d55) - remove app support
+
 ## 2026-07-13
 
 - [7d31102](https://github.com/craigahobbs/javascript-template/commit/7d31102) - schema-markdown 1.3
