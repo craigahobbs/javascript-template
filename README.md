@@ -8,7 +8,7 @@
 - Run unit tests with [node --test](https://nodejs.org/api/test.html)
 - Code coverage using [c8](https://www.npmjs.com/package/c8)
   - 100% code coverage enforced (configurable)
-- Static code analysis using [simple-lint](https://github.com/craigahobbs/simple-lint#readme)
+- Static code analysis using [simple-esm-lint](https://github.com/craigahobbs/simple-esm-lint#readme)
 - Package documentation using [jsdoc](https://www.npmjs.com/package/jsdoc)
 - Publish the package to [npm](https://www.npmjs.com/)
 - Publish documentation to [GitHub Pages](https://pages.github.com/)
