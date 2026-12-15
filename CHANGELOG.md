@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-15
+
+- [61693e1](https://github.com/craigahobbs/javascript-template/commit/61693e1) - update for javascript-build's simple-lint - the makefile no longer downloads eslint.config.js
+
 ## 2026-07-30
 
 - [41a9d55](https://github.com/craigahobbs/javascript-template/commit/41a9d55) - remove app support
