@@ -1,7 +1,0 @@
-{# Delete this utility file #}
-{% template_specialize_rename 'javascript-template.txt' %}
-
-{# Rename the package source and test files #}
-{% set packageFile = package[:1] + package.replace('-', ' ').title().replace(' ', '')[1:] + '.js' -%}
-{% template_specialize_rename 'lib/packageName.js', packageFile %}
-{% template_specialize_rename 'test/testPackageName.js', 'test' + packageFile[:1].upper() + packageFile[1:] %}
